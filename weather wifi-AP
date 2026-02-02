@@ -160,10 +160,28 @@ void loop() {
 
   // LED制御
   switch (colorMode) {
-    case 1: digitalWrite(LED_R, HIGH); digitalWrite(LED_G, LOW);  digitalWrite(LED_B, LOW);  break;
-    case 2: digitalWrite(LED_R, LOW);  digitalWrite(LED_G, HIGH); digitalWrite(LED_B, LOW);  break;
-    case 3: digitalWrite(LED_R, LOW);  digitalWrite(LED_G, LOW);  digitalWrite(LED_B, HIGH); break;
-    default: digitalWrite(LED_R, LOW); digitalWrite(LED_G, LOW);  digitalWrite(LED_B, LOW);  break;
+    case 1: 
+      digitalWrite(LED_R, HIGH);
+      digitalWrite(LED_G, LOW);
+      digitalWrite(LED_B, LOW);
+      break;
+    case 2: 
+      digitalWrite(LED_R, LOW);
+      digitalWrite(LED_G, HIGH);
+      digitalWrite(LED_B, LOW);  
+      break;
+    case 3: 
+      digitalWrite(LED_R, LOW);
+      digitalWrite(LED_G, LOW);
+      digitalWrite(LED_B, HIGH);
+      break;
+    case 4:
+      digitalWrite(LED_R, LOW);
+      digitalWrite(LED_G, LOW);
+      digitalWrite(LED_B, LOW);
+      break;
+    default: 
+      break;
   }
 
   sensors_event_t h, t;
